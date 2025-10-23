@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>عن المدرسة - زيد بن حارثة الخاصة</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap');
+    :root{--egy-red:#C8102E;--egy-black:#000;--egy-white:#fff;--gold:#D4AF37;--muted:#555;--maxw:1100px}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:'Cairo',sans-serif;background:#fafafa;color:var(--egy-black)}
+    header{background:var(--egy-red);color:var(--egy-white);padding:14px 12px}
+    .container{max-width:var(--maxw);margin:0 auto;padding:0 16px}
+    .topbar{display:flex;align-items:center;gap:14px}
+    .logo{width:68px;height:68px;object-fit:contain;border-radius:8px;background:var(--egy-white);padding:4px}
+    .school-title{font-size:20px;margin:0;font-weight:700}
+    nav{margin-top:12px;display:flex;flex-wrap:wrap;gap:8px}
+    nav a{color:var(--egy-white);text-decoration:none;padding:8px 12px;border-radius:8px;font-weight:600}
+    nav a.active, nav a:hover{background:rgba(0,0,0,0.12)}
+    main.container{padding:26px 16px}
+    .card{background:var(--egy-white);padding:18px;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,0.06)}
+    h2{margin:0 0 10px;color:var(--egy-black)}
+    ul{color:var(--muted);padding-left:18px}
+    .admin{margin-top:14px;background:linear-gradient(90deg,var(--egy-white),#fff);border-radius:10px;padding:12px;border-left:6px solid var(--gold)}
+    footer{padding:18px 16px;text-align:center;color:var(--muted)}
+    @media (max-width:720px){.logo{width:56px;height:56px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="topbar">
+        <img src="logo.jpg" alt="شعار المدرسة" class="logo">
+        <div>
+          <div class="school-title">مدرسة زيد بن حارثة الخاصة</div>
+          <div style="font-size:13px;color:rgba(255,255,255,0.95)">الوايلي — القاهرة</div>
+          <div style="font-size:11px;color:rgba(255,255,255,0.9);margin-top:6px">مدرسة زيد بن حارثة الخاصة — الوايلي، القاهرة</div>
+        </div>
+      </div>
+
+      <nav aria-label="قائمة التنقل">
+        <a href="index.html">الرئيسية</a>
+        <a class="active" href="about.html">عن المدرسة</a>
+        <a href="stages.html">المراحل</a>
+        <a href="curriculum.html">المنهج</a>
+        <a href="admissions.html">القبول</a>
+        <a href="contact.html">اتصل بنا</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="card">
+      <h2>عن المدرسة</h2>
+      <p>تأسست مدرسة زيد بن حارثة الخاصة لتقديم تعليم متميز في منطقة الوايلي بالقاهرة. تلتزم المدرسة بتوفير بيئة تعليمية آمنة وشاملة تدمج بين المنهج الأكاديمي والمهارات العملية والأنشطة الثقافية.</p>
+      <ul>
+        <li>كادر تدريسي مؤهل ومتفانى.</li>
+        <li>برامج إثرائية وفنية ورياضية.</li>
+        <li>بيئة مدرسية آمنة ومجهزة.</li>
+      </ul>
+
+      <div class="admin">
+        <strong>إدارة المدرسة:</strong>
+        <p style="margin:6px 0"><strong>المديرة:</strong> أ. عزة مجاهد</p>
+<p style="margin:6px 0"><strong>رئيس مجلس الادارة:</strong> د. مصطفى سامح</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    © 2025 مدرسة زيد بن حارثة الخاصة — الوايلي، القاهرة.
+  </footer>
+</body>
+</html>

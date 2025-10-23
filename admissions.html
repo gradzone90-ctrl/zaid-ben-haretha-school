@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>القبول والتسجيل - زيد بن حارثة</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap');
+    :root{--egy-red:#C8102E;--black:#000;--white:#fff;--muted:#555;--gold:#D4AF37;--maxw:1100px}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:'Cairo',sans-serif;background:#fff;color:var(--black)}
+    header{background:var(--egy-red);color:var(--white);padding:14px}
+    .container{max-width:var(--maxw);margin:0 auto;padding:0 16px}
+    .topbar{display:flex;align-items:center;gap:14px}
+    .logo{width:68px;height:68px;object-fit:contain;border-radius:8px;background:var(--white);padding:4px}
+    nav{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}
+    nav a{color:var(--white);text-decoration:none;padding:8px 12px;border-radius:8px;font-weight:600}
+    nav a.active, nav a:hover{background:rgba(0,0,0,0.12)}
+    main.container{padding:26px 16px}
+    .card{background:#fff;padding:18px;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,0.06)}
+    form{display:flex;flex-direction:column;gap:10px;margin-top:12px}
+    input,textarea{padding:10px;border-radius:8px;border:1px solid #e6e6e6;font-family:'Cairo',sans-serif}
+    .note{color:var(--muted);font-size:14px}
+    .submit{background:var(--egy-black);color:var(--white);border:none;padding:10px 14px;border-radius:10px;font-weight:700;cursor:pointer}
+    footer{padding:18px;text-align:center;color:var(--muted)}
+    @media (max-width:720px){.logo{width:56px;height:56px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="topbar">
+        <img src="logo.jpg" alt="شعار المدرسة" class="logo">
+        <div>
+          <div style="font-weight:700;font-size:18px">مدرسة زيد بن حارثة الخاصة</div>
+          <div style="font-size:12px;color:rgba(255,255,255,0.95)">الوايلي — القاهرة</div>
+        </div>
+      </div>
+
+      <nav>
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">عن المدرسة</a>
+        <a href="stages.html">المراحل</a>
+        <a href="curriculum.html">المنهج</a>
+        <a class="active" href="admissions.html">القبول</a>
+        <a href="contact.html">اتصل بنا</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="card">
+      <h2>القبول والتسجيل</h2>
+      <p class="note">مواعيد التقديم بالمكتب: من الأحد إلى الخميس — 9:00 صباحًا حتى 2:00 ظهرًا.</p>
+      <p>الأوراق المطلوبة عند التسجيل:</p>
+      <ul>
+        <li>نسخة من شهادة ميلاد الطالب.</li>
+        <li>صور شخصية حديثة.</li>
+        <li>كشف طبي أو صحيفة حالة صحية إن وُجدت.</li>
+      </ul>
+
+<form
+  action="https://formspree.io/f/xwprddvp"
+  method="POST"
+> 
+  <label>اسم الطالب</label>
+        <input type="text" name="name">
+  <label>تاريخ الميلاد:</label>
+    <input type="date" name="name">
+<label>اسم ولي الأمر</label>
+        <input type="text" name="name">
+        <label>هاتف للتواصل</label>
+        <input type="tel" name="name">
+  
+  <!-- your other form fields go here -->
+  
+<button type="submit" style="
+  background-color: #c00;        /* أحمر */
+  color: #000;                   /* كتابة سوداء */
+  font-weight: bold;             /* عريض */
+  font-size: 22px;               /* خط كبير وواضح */
+  padding: 14px 30px;            /* مساحة مريحة */
+  border: 3px solid #000;        /* إطار أسود واضح */
+  border-radius: 10px;           /* زوايا ناعمة */
+  cursor: pointer;
+  transition: all 0.3s ease;
+">
+  إرسال
+</button>
+
+<style>
+  button:hover {
+    background-color: #fff;      /* أبيض عند المرور */
+    color: #c00;                 /* أحمر للكتابة */
+    transform: scale(1.08);      /* تكبير خفيف */
+  }
+</style>
+
+
+</form>
+    </div>
+  </main>
+
+  <footer>
+    © 2025 مدرسة زيد بن حارثة الخاصة.
+  </footer>
+</body>
+</html>

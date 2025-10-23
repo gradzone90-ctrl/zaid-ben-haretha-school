@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>الرئيسية - مدرسة زيد بن حارثة الخاصة</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap');
+    :root{
+      --red:#c11a1a;
+      --black:#0b0b0b;
+      --white:#ffffff;
+      --gold:#c69c3b;
+      --bg:#fbfbfb;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:'Cairo',sans-serif;background:var(--bg);color:var(--black);line-height:1.6}
+    header{background:var(--red);color:var(--white);padding:18px 12px}
+    .container{max-width:1100px;margin:0 auto;padding:0 14px}
+    .brand{display:flex;gap:14px;align-items:center}
+    .brand img{width:72px;height:72px;border-radius:10px;object-fit:cover;border:3px solid var(--white)}
+    .brand h1{margin:0;font-size:20px;font-weight:700}
+    .brand p{margin:0;font-size:13px;opacity:0.95}
+    nav{margin-top:12px;display:flex;flex-wrap:wrap;gap:8px}
+    nav a{color:var(--white);text-decoration:none;padding:7px 12px;border-radius:8px;font-weight:600}
+    nav a.active, nav a:hover{background:rgba(255,255,255,0.12)}
+    main{padding:28px 0}
+    .hero{background:var(--white);border-radius:12px;padding:28px;box-shadow:0 10px 30px rgba(0,0,0,0.06);text-align:center}
+    .hero h2{margin:0 0 8px;color:var(--black)}
+    .hero p{margin:0 0 16px;color:#333}
+    .btn{display:inline-block;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:700}
+    .btn-primary{background:var(--black);color:var(--white)}
+    .btn-outline{background:transparent;border:2px solid var(--gold);color:var(--black)}
+    .three-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:20px}
+    .card{background:var(--white);padding:16px;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,0.05)}
+    footer{padding:18px 0;text-align:center;color:#555}
+    @media (max-width:780px){.brand img{width:56px;height:56px}.brand h1{font-size:18px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="brand">
+        <img src="logo.jpg" alt="شعار مدرسة زيد بن حارثة">
+        <div>
+          <h1>مدرسة زيد بن حارثة الخاصة</h1>
+          <p>مدرسة زيد بن حارثة الخاصة — الوايلي، القاهرة</p>
+        </div>
+      </div>
+      <nav aria-label="قائمة التنقل">
+        <a class="active" href="index.html">الرئيسية</a>
+        <a href="about.html">عن المدرسة</a>
+        <a href="stages.html">المراحل الدراسية</a>
+        <a href="curriculum.html">المنهج</a>
+        <a href="admissions.html">القبول</a>
+        <a href="contact.html">اتصل بنا</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h2>أهلاً بكم في مدرسة زيد بن حارثة الخاصة</h2>
+      <p>نقدّم بيئة تعليمية آمنة ومحفزة لمراحل رياض الأطفال، الابتدائي، والإعدادي — تربية، معرفة، وقيم.</p>
+      <div>
+        <a class="btn btn-primary" href="admissions.html">تقديم الآن</a>
+        <a class="btn btn-outline" href="contact.html" style="margin-left:10px">اطلب معلومات</a>
+      </div>
+
+      <div class="three-cards" style="margin-top:20px">
+        <div class="card">
+          <h3 style="margin:0 0 6px;color:var(--red)">بيئة آمنة</h3>
+          <p style="margin:0;color:#444">مرافق حديثة وإجراءات سلامة مدروسة لراحة أولياء الأمور والطلاب.</p>
+        </div>
+        <div class="card">
+          <h3 style="margin:0 0 6px;color:var(--red)">كادر مؤهل</h3>
+          <p style="margin:0;color:#444">معلمون مؤهلون يهتمون بتنمية مهارات كل طالب.</p>
+        </div>
+        <div class="card">
+          <h3 style="margin:0 0 6px;color:var(--red)">برامج متكاملة</h3>
+          <p style="margin:0;color:#444">منهج توازني مع أنشطة فنية ورياضية ومهارات حياة.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <small>© 2025 مدرسة زيد بن حارثة الخاصة — جميع الحقوق محفوظة.</small>
+    </div>
+  </footer>
+</body>
+</html>
